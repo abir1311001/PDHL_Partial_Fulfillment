@@ -1,0 +1,791 @@
+{
+ "co_base": {
+  "objective": 99639.97348002152,
+  "gap": 0.004989095642980015,
+  "dep_cost": 38845.9734800215,
+  "ship_cost": 10794.0,
+  "open_cost": 50000.0,
+  "open": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "stats": {
+   "vars": 1037,
+   "constrs": 4261,
+   "binaries": 389,
+   "runtime": 685.7792499065399,
+   "gap": 0.004989095642980015,
+   "solver": "Gurobi"
+  },
+  "j": {
+   "1": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 0.96,
+      "qty": 300
+     },
+     {
+      "facility": 2,
+      "period": 2,
+      "arrival": 36.96,
+      "qty": 288
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.96,
+     "between": [
+      12.0
+     ],
+     "terminal": 12.0
+    }
+   },
+   "2": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 0.83,
+      "qty": 180
+     },
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 1.43,
+      "qty": 360
+     },
+     {
+      "facility": 2,
+      "period": 2,
+      "arrival": 36.83,
+      "qty": 332
+     },
+     {
+      "facility": 5,
+      "period": 2,
+      "arrival": 37.43,
+      "qty": 190
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.83,
+     "between": [
+      0.0,
+      12.0,
+      0.0
+     ],
+     "terminal": 11.970000000000002
+    }
+   },
+   "3": {
+    "shipments": [
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 0.53,
+      "qty": 369
+     },
+     {
+      "facility": 3,
+      "period": 2,
+      "arrival": 36.53,
+      "qty": 331
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.53,
+     "between": [
+      6.48
+     ],
+     "terminal": 8.99
+    }
+   },
+   "4": {
+    "shipments": [
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 1.98,
+      "qty": 400
+     },
+     {
+      "facility": 2,
+      "period": 2,
+      "arrival": 37.23,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 1.98,
+     "between": [
+      13.916666666666666
+     ],
+     "terminal": 13.436666666666673
+    }
+   },
+   "5": {
+    "shipments": [
+     {
+      "facility": 4,
+      "period": 1,
+      "arrival": 0.38,
+      "qty": 351
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 0.57,
+      "qty": 400
+     },
+     {
+      "facility": 4,
+      "period": 2,
+      "arrival": 36.38,
+      "qty": 349
+     },
+     {
+      "facility": 1,
+      "period": 2,
+      "arrival": 36.57,
+      "qty": 390
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.38,
+     "between": [
+      0.0,
+      11.968,
+      0.0
+     ],
+     "terminal": 11.972
+    }
+   },
+   "6": {
+    "shipments": [
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 0.24,
+      "qty": 400
+     },
+     {
+      "facility": 3,
+      "period": 2,
+      "arrival": 36.24,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.24,
+     "between": [
+      14.666666666666666
+     ],
+     "terminal": 14.426666666666666
+    }
+   },
+   "7": {
+    "shipments": [
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 0.5,
+      "qty": 347
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 1.09,
+      "qty": 325
+     },
+     {
+      "facility": 5,
+      "period": 2,
+      "arrival": 36.5,
+      "qty": 203
+     },
+     {
+      "facility": 1,
+      "period": 2,
+      "arrival": 37.09,
+      "qty": 385
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.5,
+     "between": [
+      0.0,
+      9.12,
+      0.0
+     ],
+     "terminal": 11.979999999999995
+    }
+   },
+   "8": {
+    "shipments": [
+     {
+      "facility": 4,
+      "period": 1,
+      "arrival": 0.86,
+      "qty": 400
+     },
+     {
+      "facility": 4,
+      "period": 2,
+      "arrival": 36.86,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.86,
+     "between": [
+      14.666666666666666
+     ],
+     "terminal": 13.806666666666667
+    }
+   }
+  },
+  "summary": {
+   "shipments": 22,
+   "units": 7500,
+   "avg_total_dep_time": 24.96,
+   "dep_cost_exact": 38247.207480916695
+  }
+ },
+ "co_win1": {
+  "objective": 206593.62024657763,
+  "gap": 0.0030556676304758956,
+  "dep_cost": 139379.62024657763,
+  "ship_cost": 17214.0,
+  "open_cost": 50000.0,
+  "open": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "stats": {
+   "vars": 341,
+   "constrs": 1429,
+   "binaries": 125,
+   "runtime": 0.14873194694519043,
+   "gap": 0.0030556676304758956,
+   "solver": "Gurobi"
+  },
+  "j": {
+   "1": {
+    "shipments": [
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 1.72,
+      "qty": 154
+     },
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 1.82,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 1.72,
+     "between": [
+      0.0
+     ],
+     "terminal": 25.96000000000001
+    }
+   },
+   "2": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 0.83,
+      "qty": 400
+     },
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 1.43,
+      "qty": 397
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 2.12,
+      "qty": 245
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.83,
+     "between": [
+      0.0,
+      0.0
+     ],
+     "terminal": 24.85888888888889
+    }
+   },
+   "3": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 1.65,
+      "qty": 400
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 1.73,
+      "qty": 155
+     }
+    ],
+    "deprivation_model": {
+     "initial": 1.65,
+     "between": [
+      0.0
+     ],
+     "terminal": 25.95
+    }
+   },
+   "4": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 1.23,
+      "qty": 300
+     },
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 1.74,
+      "qty": 400
+     },
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 1.98,
+      "qty": 150
+     }
+    ],
+    "deprivation_model": {
+     "initial": 1.23,
+     "between": [
+      0.0,
+      0.0
+     ],
+     "terminal": 25.436666666666667
+    }
+   },
+   "5": {
+    "shipments": [
+     {
+      "facility": 4,
+      "period": 1,
+      "arrival": 0.38,
+      "qty": 400
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 0.57,
+      "qty": 400
+     },
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 1.29,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.38,
+     "between": [
+      0.0,
+      0.0
+     ],
+     "terminal": 33.22
+    }
+   },
+   "6": {
+    "shipments": [
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 0.24,
+      "qty": 400
+     },
+     {
+      "facility": 4,
+      "period": 1,
+      "arrival": 2.06,
+      "qty": 400
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 2.31,
+      "qty": 150
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.24,
+     "between": [
+      0.0,
+      0.0
+     ],
+     "terminal": 21.093333333333334
+    }
+   },
+   "7": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 0.31,
+      "qty": 400
+     },
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 0.5,
+      "qty": 399
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 1.09,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.31,
+     "between": [
+      0.0,
+      0.0
+     ],
+     "terminal": 23.73
+    }
+   },
+   "8": {
+    "shipments": [
+     {
+      "facility": 4,
+      "period": 1,
+      "arrival": 0.86,
+      "qty": 400
+     },
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 1.35,
+      "qty": 300
+     },
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 1.48,
+      "qty": 150
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.86,
+     "between": [
+      0.0,
+      0.0
+     ],
+     "terminal": 25.80666666666667
+    }
+   }
+  },
+  "summary": {
+   "shipments": 22,
+   "units": 7200,
+   "avg_total_dep_time": 26.659444444444443,
+   "dep_cost_exact": 133372.3559458974
+  }
+ },
+ "co_win3": {
+  "objective": 91196.36045883398,
+  "gap": 0.18677099213375192,
+  "dep_cost": 28998.360458833988,
+  "ship_cost": 12198.0,
+  "open_cost": 50000.0,
+  "open": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "stats": {
+   "vars": 2093,
+   "constrs": 8533,
+   "binaries": 797,
+   "runtime": 1800.013442993164,
+   "gap": 0.18677099213375192,
+   "solver": "Gurobi"
+  },
+  "j": {
+   "1": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 0.96,
+      "qty": 223
+     },
+     {
+      "facility": 2,
+      "period": 2,
+      "arrival": 24.96,
+      "qty": 188
+     },
+     {
+      "facility": 2,
+      "period": 3,
+      "arrival": 48.96,
+      "qty": 176
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.96,
+     "between": [
+      6.159999999999938,
+      8.959999999999713
+     ],
+     "terminal": 8.959999999999999
+    }
+   },
+   "2": {
+    "shipments": [
+     {
+      "facility": 5,
+      "period": 1,
+      "arrival": 1.43,
+      "qty": 400
+     },
+     {
+      "facility": 5,
+      "period": 2,
+      "arrival": 25.43,
+      "qty": 394
+     },
+     {
+      "facility": 5,
+      "period": 3,
+      "arrival": 49.43,
+      "qty": 306
+     }
+    ],
+    "deprivation_model": {
+     "initial": 1.43,
+     "between": [
+      6.222222222222222,
+      6.488888888888889
+     ],
+     "terminal": 8.969999999999901
+    }
+   },
+   "3": {
+    "shipments": [
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 0.53,
+      "qty": 188
+     },
+     {
+      "facility": 3,
+      "period": 2,
+      "arrival": 24.53,
+      "qty": 225
+     },
+     {
+      "facility": 3,
+      "period": 3,
+      "arrival": 48.53,
+      "qty": 191
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.53,
+     "between": [
+      8.960000000000004,
+      6.0
+     ],
+     "terminal": 8.190000000000007
+    }
+   },
+   "4": {
+    "shipments": [
+     {
+      "facility": 2,
+      "period": 1,
+      "arrival": 1.23,
+      "qty": 334
+     },
+     {
+      "facility": 2,
+      "period": 2,
+      "arrival": 25.23,
+      "qty": 320
+     },
+     {
+      "facility": 2,
+      "period": 3,
+      "arrival": 49.23,
+      "qty": 259
+     }
+    ],
+    "deprivation_model": {
+     "initial": 1.23,
+     "between": [
+      6.186666666666667,
+      6.933333333333334
+     ],
+     "terminal": 8.956666666666665
+    }
+   },
+   "5": {
+    "shipments": [
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 0.57,
+      "qty": 400
+     },
+     {
+      "facility": 4,
+      "period": 2,
+      "arrival": 24.38,
+      "qty": 250
+     },
+     {
+      "facility": 1,
+      "period": 2,
+      "arrival": 24.57,
+      "qty": 300
+     },
+     {
+      "facility": 4,
+      "period": 3,
+      "arrival": 48.38,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.57,
+     "between": [
+      11.01000000000003,
+      0.0,
+      6.4
+     ],
+     "terminal": 10.82
+    }
+   },
+   "6": {
+    "shipments": [
+     {
+      "facility": 3,
+      "period": 1,
+      "arrival": 0.24,
+      "qty": 282
+     },
+     {
+      "facility": 3,
+      "period": 2,
+      "arrival": 24.24,
+      "qty": 337
+     },
+     {
+      "facility": 3,
+      "period": 3,
+      "arrival": 48.24,
+      "qty": 277
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.24,
+     "between": [
+      8.96,
+      6.026666666666729
+     ],
+     "terminal": 8.986666666666666
+    }
+   },
+   "7": {
+    "shipments": [
+     {
+      "facility": 1,
+      "period": 1,
+      "arrival": 1.09,
+      "qty": 400
+     },
+     {
+      "facility": 5,
+      "period": 2,
+      "arrival": 24.5,
+      "qty": 400
+     },
+     {
+      "facility": 1,
+      "period": 3,
+      "arrival": 49.09,
+      "qty": 400
+     }
+    ],
+    "deprivation_model": {
+     "initial": 1.09,
+     "between": [
+      7.409999999999882,
+      8.59
+     ],
+     "terminal": 6.910000000000118
+    }
+   },
+   "8": {
+    "shipments": [
+     {
+      "facility": 4,
+      "period": 1,
+      "arrival": 0.86,
+      "qty": 282
+     },
+     {
+      "facility": 4,
+      "period": 2,
+      "arrival": 24.86,
+      "qty": 282
+     },
+     {
+      "facility": 4,
+      "period": 3,
+      "arrival": 48.86,
+      "qty": 286
+     }
+    ],
+    "deprivation_model": {
+     "initial": 0.86,
+     "between": [
+      8.96,
+      8.96
+     ],
+     "terminal": 7.886666666666667
+    }
+   }
+  },
+  "summary": {
+   "shipments": 25,
+   "units": 7500,
+   "avg_total_dep_time": 24.852222222222224,
+   "dep_cost_exact": 28651.255549886628
+  }
+ }
+}

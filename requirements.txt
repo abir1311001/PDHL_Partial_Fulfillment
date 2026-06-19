@@ -1,0 +1,8 @@
+# Python 3.10+
+# Solver: Gurobi (gurobipy) for the full campaign, or open-source HiGHS (highspy).
+gurobipy>=10.0
+highspy>=1.7
+numpy>=1.24
+matplotlib>=3.7
+pandas>=2.0
+python-docx>=1.1

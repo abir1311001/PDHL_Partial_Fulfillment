@@ -34,14 +34,16 @@ This solves all 233 jobs and checkpoints to `campaign_results.json` after every 
 After `campaign_results.json` exists:
 
 - `python make_figures.py` -> Figures 2-5 (network, sensitivity cost composition, vehicle capacity, dispatch windows): `fig2_network.png`, `fig3_sensitivity_costs.png`, `fig4_vehicle_capacity.png`, `fig5_dispatch_windows.png`.
-- `python make_revision_artifacts.py` -> the fleet, single-sourcing, baseline, and carryover tables (printed) plus `fig8_carryover.png` (manuscript Figure 6) and `fig7_heuristic_stability.png` (manuscript Figure 8).
+- `python make_revision_artifacts.py` -> the fleet, single-sourcing, baseline, and carryover tables (printed) plus `fig8_carryover.png` (manuscript Figure 6) and `fig7_heuristic_stability.png` (manuscript Figure 10).
 - `python make_multiinstance.py` -> the multi-instance distribution table (printed) and `fig_multiinstance.png` (manuscript Figure 7).
 - `python carryover_sensitivity.py` -> the depletion-rule sensitivity (manuscript Table 12), a post-hoc re-evaluation of optimal plans (no solver needed).
 - `python run_carryover.py` -> re-optimizes the base case and the window sweep under the explicit carryover formulation in `carryover_model.py` (inventory-state variables with a per-interval stockout binary), verifies each solution against the carryover simulator, and saves `carryover_results.json`. This produces the re-optimized depletion-rule result reported in Section 4.2.8 (carryover lowers the base case to 99,640 and the single-window case to 206,594, so the one-to-two window ratio falls from 23.7 to 2.1). Needs Gurobi; the model is heavier than the base model.
 
+- `python run_fullcov.py` -> the full-coverage versus partial-fulfillment head-to-head (Section 4.2.10). For the base case and the twenty replication instances it raises the vehicle capacity to 800 gal so full coverage is feasible, solves each instance twice (partial fulfillment and a `full_coverage` constraint), verifies both against the simulator, and saves `fullcov_results.json`. Partial fulfillment lowers social cost by 23.5 percent on the base case and a median of 45.3 percent across the twenty instances. Needs Gurobi (the model exceeds the size-limited license). The notebook `Run_FullCoverage.ipynb` runs this and prints the per-instance table and the distribution.
+- `python make_fullcov_fig.py` -> manuscript Figure 8 (`fig_fullcov.png`), the social-cost saving from partial fulfillment across the base case and the twenty instances, from `fullcov_results.json`.
 - `python make_fig1.py` -> Figure 1, the deprivation-cost schematic (illustrative, not computed from results): `fig1_deprivation_annotated.png`.
 
-Note: PNG file names do not all match manuscript figure numbers. Mapping: Figure 1 = fig1_deprivation_annotated.png; Figures 2-5 = fig2-fig5; Figure 6 = fig8_carryover.png; Figure 7 = fig_multiinstance.png; Figure 8 = fig7_heuristic_stability.png.
+Note: PNG file names do not all match manuscript figure numbers. Mapping: Figure 1 = fig1_deprivation_annotated.png; Figures 2-5 = fig2_network.png, fig3_sensitivity_costs.png, fig4_vehicle_capacity.png, fig5_dispatch_windows.png; Figure 6 = fig8_carryover.png; Figure 7 = fig_multiinstance.png; Figure 8 = fig_fullcov.png; Figure 9 = fig6_heuristic_vs_exact.png; Figure 10 = fig7_heuristic_stability.png.
 
 ## Verification
 
